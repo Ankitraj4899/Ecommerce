@@ -1,0 +1,17 @@
+.hero_content button {
+    width: 210px;
+    height: 52px;
+    border: 0;
+    border-radius: 62px;
+    background: #000;
+    color: #fff;
+    font: 500 16px/1 variables.$font-family, Arial, sans-serif;
+    cursor: pointer;
+}
+
+
+@media (max-width: 640px) {
+    .hero_content button {
+        width: 100%;
+    }
+}
